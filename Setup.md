@@ -1,6 +1,6 @@
 # Introduction
 
-Salut mon grand, on va apprendre à setup un environnement de développement de WhatThePhoqueBot ! (WAAAAAAAAAAAAAAAAAAAAAAA) 😲 <br/>
+Salut mon grand, on va apprendre à setup un environnement de développement de WhatThePhoqueBot (wtpbot) ! (WAAAAAAAAAAAAAAAAAAAAAAA) 😲 <br/>
 On va faire très simple et hyper néophyte/drôle pour bien comprendre tous les rouages du setup, ça va juste demander un peu de lecture.
 
 Donc du coup ce qu'il faut faire pour setup déjà c'est d'**avoir une machine Linux**, alors oui c'est un peu relou mais c'est vachement mieux pour tout. Que ce soit développer, installer des logiciels, gérer les plugins wtpbot, mais c'est vrai que ça peut etre un peu relou si vous déployez pas sur des vrais serveurs de sortir de vos habitudes Windows... Bref **si vous préférez Windows** ya pas de problèmes mais malheureusement **vous n'aurez probablement pas accès à certaines features...** Genre installer la base de données (MongoDB) vous allez voir vous allez vous arracher les cheveux tellement Windows ça pue la merde.
@@ -22,4 +22,58 @@ Si vous êtes étudiant, vous pouvez avoir GitHub Pro et avoir cette machine VPS
 
 Honnêtement, si vous êtes prêt à setup ce genre de choses, c'est que vous êtes un utilisateur avancé, sinon **je vous conseille VIVEMENT un Dual-Boot Linux.**
 
-Voilà déjà on a une bonne base.
+Voilà déjà on a une bonne base. 😎 <br/>
+Maintenant il nous reste une bonne partie !
+
+# Prérequis
+Donc maintenant que je considère que vous êtes passé sous Linux, voici ce qu'il y a à installer : [Prérequis](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#pr%C3%A9requis) <br/>
+
+D'abord, on va démarrer un terminal pour configurer et mettre à jour et installer git à votre Linux si vous ne l'avez pas déjà fait : 
+
+```
+sudo apt update
+sudo apt upgrade
+sudo apt install git
+```
+
+En effet, Linux est très centré sur le terminal, globalement beaucoup de choses passent par le terminal pour installer des logiciels sur Linux. Un terminal si vous ne savez vraiment pas ce que c'est, c'est comme faire des actions sur votre machine, sauf que plutôt que d'utiliser l'interface qu'on vous propose avec une souris, vous allez le faire avec des lignes de "code". Ça a des avantages et des inconvénients dont vous vous rendrez compte par vous même. Vous pouvez tester de changer de dossier par exemple avec la commande `cd` et `ls` pour voir l'intérieur de ce dossier.
+```
+ls # Pour voir ce qu'il y a dans le dossier dans lequel vous êtes
+cd Documents # Pour accéder au dossier Documents
+cd .. # Pour revenir au dossier parent
+```
+
+Ensuite NodeJS : https://www.digitalocean.com/community/tutorials/how-to-install-node-js-on-ubuntu-20-04-fr
+```
+sudo apt install nodejs npm
+npm i -g nodemon
+```
+À noter, j'ai ajouté nodemon pour plus tard. <br/>
+
+Maintenant MongoDB ici : https://www.mongodb.com/docs/manual/installation/ <br/>
+Sélectionnez la plateforme que vous avez et suivez les instructions !
+
+# Installation
+Et ensuite l'installation : [Installation](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#installation) <br/>
+
+En premier lieu, il faut copier le code de WhatThePhoqueBot sur ta machine, pour déplace toi dans le dossier de ton choix avec le terminal et sa commande `cd` et clone le code : 
+```
+git clone https://github.com/LotharieSlayer/wtpbot/
+```
+
+### Ensuite on va configurer MongoDB rapidos : 
+Tu vas dans `/etc/mongod.conf` et tu l'édites avec ce que tu veux, tu enlèves les # qui traines devant ces deux lignes.
+```
+replication:
+   replSetName: "rs0"
+```
+Et tu fais `systemctl restart mongod` dans ton terminal.
+
+# Démarrage
+Enfin le démarrage : [Démarrage](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#d%C3%A9marrage)
+Pour démarrer le bot la première fois : Lancez votre terminal dans le dossier du bot (genre depuis wtpbot/) et ensuite faites : 
+```
+npm run dev
+```
+Le bot devrait être connecté, avoir chargé les plugins, et vous dire dans quels guilds (serveurs) il est !
+
