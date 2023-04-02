@@ -28,12 +28,14 @@ Maintenant il nous reste une bonne partie !
 # Prérequis
 Donc maintenant que je considère que vous êtes passé sous Linux, voici ce qu'il y a à installer : [Prérequis](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#pr%C3%A9requis) <br/>
 
-D'abord, on va démarrer un terminal pour configurer et mettre à jour et installer git à votre Linux si vous ne l'avez pas déjà fait : 
+D'abord, on va démarrer un terminal pour configurer et mettre à jour et installer git et Visual Studio Code à votre Linux si vous ne l'avez pas déjà fait : 
 
 ```
 sudo apt update
 sudo apt upgrade
 sudo apt install git
+sudo apt install snapd
+sudo snap install code --classic
 ```
 
 En effet, Linux est très centré sur le terminal, globalement beaucoup de choses passent par le terminal pour installer des logiciels sur Linux. Un terminal si vous ne savez vraiment pas ce que c'est, c'est comme faire des actions sur votre machine, sauf que plutôt que d'utiliser l'interface qu'on vous propose avec une souris, vous allez le faire avec des lignes de "code". Ça a des avantages et des inconvénients dont vous vous rendrez compte par vous même. Vous pouvez tester de changer de dossier par exemple avec la commande `cd` et `ls` pour voir l'intérieur de ce dossier.
