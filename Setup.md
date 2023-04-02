@@ -1,3 +1,5 @@
+# Introduction
+
 Salut mon grand, on va apprendre à setup un environnement de développement de WhatThePhoqueBot ! (WAAAAAAAAAAAAAAAAAAAAAAA) 😲 <br/>
 On va faire très simple et hyper néophyte/drôle pour bien comprendre tous les rouages du setup, ça va juste demander un peu de lecture.
 
