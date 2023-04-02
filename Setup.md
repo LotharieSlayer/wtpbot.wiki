@@ -77,10 +77,16 @@ Du coup faut aller sur https://discord.com/developers/applications, créer une a
 Pour l'ajouter a ton serveur, `https://discord.com/api/oauth2/authorize?client_id=VOTRE_CLIENT_ID&permissions=8&scope=bot%20applications.commands` ce lien tu le prends, tu remplaces `VOTRE_CLIENT_ID` par le Client ID de ton bot (PAS LE TOKEN), tu vas le trouver tkt, et ensuite tu colles ce lien dans ton navigateur et tu l'ajoutes à ton serveur.
 
 # Démarrage
-Enfin le démarrage : [Démarrage](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#d%C3%A9marrage)
-Pour démarrer le bot la première fois : Lancez votre terminal dans le dossier du bot (genre depuis wtpbot/) et ensuite faites : 
+Enfin le démarrage : [Démarrage](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#d%C3%A9marrage) <br/>
+
+Pour démarrer le bot la première fois :
+Lancez votre terminal dans le dossier du bot (genre depuis wtpbot/) et ensuite faites
 ```
+code .
+npm i
+npm run first
 npm run dev
 ```
-Le bot devrait être connecté, avoir chargé les plugins, et vous dire dans quels guilds (serveurs) il est !
+Visual Studio Code est lancé, le bot devrait être connecté, avoir chargé les plugins, et vous dire dans quels guilds (serveurs) il est !
+
 
