@@ -5,7 +5,9 @@ Donc du coup ce qu'il faut faire pour setup déjà c'est d'avoir une machine Lin
 
 Si vous souhaitez essayer Linux, je vous recommande Debian ou Ubuntu (plus Windows friendly) qui sont deux systèmes d'exploitations utilisant Linux, et vous le mettez en Dual-Boot avec votre Windows sur votre PC. Voilà le tuto de titouan pour le faire : https://www.youtube.com/watch?v=coEXi2SInZQ (en vrai c'est un crakito le bougre)
 
-Aparté pour les geeks ☝🤓 (si vous êtes pas geek skippez ce paragraphe) : Fous fous dites furement : "MOI FE PEUX FAIRE AVEC WSL !" Malheureusement non, c'est de la merde aussi on a besoin d'outils assez avancés (genre systemctl), alors ptet que ça marche mtn, si c'est le cas tant mieux, mais à l'heure actuelle ça marche pas (genre meme des paquets snap à l'heure ou je rédige c'est incompatible), et la vous vous dites "OUI MAIS YA TOUFOURS LES VM", et perso si vous y arrivez je veux bien savoir comment vous avez fait car j'ai moi-même eu des problèmes avec MongoDB à cause de la virtualisation.
+<details><summary> ◀️ Aparté pour les geeks ☝🤓 (si vous êtes un gros geek cliquez sur la flèche à gauche)</summary>
+Fous fous dites furement : "MOI FE PEUX FAIRE AVEC WSL !" Malheureusement non, c'est de la merde aussi on a besoin d'outils assez avancés (genre systemctl), alors ptet que ça marche mtn, si c'est le cas tant mieux, mais à l'heure actuelle ça marche pas (genre meme des paquets snap à l'heure ou je rédige c'est incompatible), et la vous vous dites "OUI MAIS YA TOUFOURS LES VM", et perso si vous y arrivez je veux bien savoir comment vous avez fait car j'ai moi-même eu des problèmes avec MongoDB à cause de la virtualisation.
+</details>
 
 Si vous souhaitez rester sur Windows sans Dual-Boot, il y a plusieurs solutions qui s'offre à vous quand même : 
 - Docker <br/>
