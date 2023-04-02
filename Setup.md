@@ -87,6 +87,6 @@ npm i
 npm run first
 npm run dev
 ```
-Visual Studio Code est lancé, le bot devrait être connecté, avoir chargé les plugins, et vous dire dans quels guilds (serveurs) il est !
-
+Visual Studio Code est lancé, le bot devrait être connecté, avoir chargé les plugins, et vous dire dans quels guilds (serveurs) il est ! <br/>
+Plus tard pour le relancer, il n'y a plus qu'à faire npm run dev !
 
