@@ -61,13 +61,18 @@ En premier lieu, il faut copier le code de WhatThePhoqueBot sur ta machine, pour
 git clone https://github.com/LotharieSlayer/wtpbot/
 ```
 
-### Ensuite on va configurer MongoDB rapidos : 
+### Ensuite on va configurer MongoDB rapidos
 Tu vas dans `/etc/mongod.conf` et tu l'édites avec ce que tu veux, tu enlèves les # qui traines devant ces deux lignes.
 ```
 replication:
    replSetName: "rs0"
 ```
-Et tu fais `systemctl restart mongod` dans ton terminal.
+Et tu fais `systemctl restart mongod` dans ton terminal. <br/>
+Toujours dans ton terminal tu fais `mongosh` puis `rs.initiate()` puis tu fais entrée, entrée, entrée jusqu'à revenir sur le truc normal, et voilà c'est finito.
+
+Maintenant faut générer un token pour ton Bot pour le faire communiquer avec Discord <br/>
+Du coup faut aller sur https://discord.com/developers/applications, créer une application, dans bot créer un bot, cliquez sur Reset Token, le copier, le coller dans un fichier nommé .env dans wtpbot/src/ sous la forme `TOKEN="votre token"` et voilà. <br/>
+Pour l'ajouter a ton serveur, `https://discord.com/api/oauth2/authorize?client_id=VOTRE_CLIENT_ID&permissions=8&scope=bot%20applications.commands` ce lien tu le prends, tu remplaces `VOTRE_CLIENT_ID` par le Client ID de ton bot (PAS LE TOKEN), tu vas le trouver tkt, et ensuite tu colles ce lien dans ton navigateur et tu l'ajoutes à ton serveur.
 
 # Démarrage
 Enfin le démarrage : [Démarrage](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#d%C3%A9marrage)
