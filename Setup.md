@@ -52,8 +52,8 @@ npm i -g nodemon
 ```
 À noter, j'ai ajouté nodemon pour plus tard. <br/>
 
-Maintenant MongoDB ici : https://www.mongodb.com/docs/manual/installation/ <br/>
-Sélectionnez la plateforme que vous avez et suivez les instructions !
+Maintenant MongoDB ici (facultatif) : https://www.mongodb.com/docs/manual/installation/ <br/>
+Sélectionnez la plateforme que vous avez et suivez les instructions ! C'est facultatif, vous n'êtes pas obligé de setup Mongo car une base de données Enmap est déjà présente de base dans la bot sans que vous n'ayez rien à faire. Certains plugins peuvent nécessité MongoDB mais ce cas est très rare, vous n'en aurez pas besoin et pourrez l'intégrer plus tard.
 
 # Installation
 Et ensuite l'installation : [Installation](https://github.com/LotharieSlayer/wtpbot/blob/main/README.md#installation) <br/>
@@ -63,7 +63,7 @@ En premier lieu, il faut copier le code de WhatThePhoqueBot sur ta machine, pour
 git clone https://github.com/LotharieSlayer/wtpbot/
 ```
 
-### Ensuite on va configurer MongoDB rapidos
+### Ensuite on va configurer MongoDB rapidos (facultatif)
 Tu vas dans `/etc/mongod.conf` et tu l'édites avec ce que tu veux, tu enlèves les # qui traines devant ces deux lignes.
 ```
 replication:
