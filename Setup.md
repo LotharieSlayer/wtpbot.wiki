@@ -52,7 +52,7 @@ npm i -g nodemon
 ```
 À noter, j'ai ajouté nodemon pour plus tard. <br/>
 
-Maintenant MongoDB ici (facultatif) : https://www.mongodb.com/docs/manual/installation/ <br/>
+Maintenant MongoDB ici (facultatif, si vous êtes un/une néophyte, ne le téléchargez surtout pas) : https://www.mongodb.com/docs/manual/installation/ <br/>
 Sélectionnez la plateforme que vous avez et suivez les instructions ! C'est facultatif, vous n'êtes pas obligé de setup Mongo car une base de données Enmap est déjà présente de base dans la bot sans que vous n'ayez rien à faire. Certains plugins peuvent nécessité MongoDB mais ce cas est très rare, vous n'en aurez pas besoin et pourrez l'intégrer plus tard.
 
 # Installation
